@@ -13,7 +13,7 @@ UCI Machine Learning Repository. https://doi.org/10.24432/C53C8N
 **Reference paper:**
 Chicco, D., & Jurman, G. (2020). Survival prediction of patients with sepsis from age,
 sex, and septic episode number alone. *Scientific Reports, 10*, 17156.
-https://doi.org/10.1038/s41598-020-73558-3
+[https://pmc.ncbi.nlm.nih.gov/articles/PMC7555553/pdf/41598_2020_Article_73558.pdf]
 
 **Changes made to the data:** the files in `clean data/` are derived from the original
 dataset. We created a stratified 80/20 train/test split (88,272 / 22,069 rows) and a
