@@ -19,6 +19,18 @@ A comparative study of four machine learning classifiers that predict whether a 
 
 The notebooks are best read in the order listed.
 
+## How to Run
+
+The modeling notebooks were run with Python 3.10 and these package versions:
+
+```bash
+pip install numpy==1.23.5 pandas==1.5.3 matplotlib==3.7.5 scikit-learn==1.3.2 xgboost==3.2.0 cvxpy==1.6.0 PiML==0.6.0.post2 ipykernel
+```
+
+- The modeling notebooks load the data directly from this repository, so an internet connection is required.
+- In the EBM notebook, keep `import cvxpy` before the `piml` imports. Without it, importing PiML crashed in our Windows environment.
+- The preprocessing notebook was run in Google Colab and also needs `seaborn` and `ucimlrepo`.
+
 ## Data
 
 | Variable | Description |
@@ -67,18 +79,6 @@ Test set performance (positive class = dead). The best value in each row is in b
 The PR-AUC baseline is 0.0735, the proportion of deaths in the test set. Cross-validated ROC-AUC ranges from 0.7040 to 0.7052 with a standard deviation of about 0.005, so the differences between models are small relative to the variation between folds.
 
 EBM shows that the estimated risk of death is roughly flat until about age 37, then rises steadily until about age 90.
-
-## How to Run
-
-The modeling notebooks were run with Python 3.10 and these package versions:
-
-```bash
-pip install numpy==1.23.5 pandas==1.5.3 matplotlib==3.7.5 scikit-learn==1.3.2 xgboost==3.2.0 cvxpy==1.6.0 PiML==0.6.0.post2 ipykernel
-```
-
-- The modeling notebooks load the data directly from this repository, so an internet connection is required.
-- In the EBM notebook, keep `import cvxpy` before the `piml` imports. Without it, importing PiML crashed in our Windows environment.
-- The preprocessing notebook was run in Google Colab and also needs `seaborn` and `ucimlrepo`.
 
 ## Limitations
 
